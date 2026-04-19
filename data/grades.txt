@@ -1,0 +1,5 @@
+S001,Math,85,Science,78,English,90,History,88,Computer,95
+S002,Math,70,Science,65,English,75,History,60,Computer,80
+S003,Math,92,Science,88,English,85,History,91,Computer,89
+S004,Math,98,Science,93,English,91,History,87,Computer,93
+S005,Math,70,Science,69,English,72,History,81,Computer,82

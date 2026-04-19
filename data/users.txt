@@ -1,0 +1,6 @@
+S001,Bibhuti Bhattarai,bibhuti,19,female,student
+S002,Prince Sen,prince,20,male,student
+S003,Suresh Dhital,suresh,21,male,student
+A001,Admin User,admin,35,male,admin
+S004,Don,don,19,female,student
+S005,Nirazan Sharma,nirajan,20,male,student

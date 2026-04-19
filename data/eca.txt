@@ -1,0 +1,5 @@
+S001,Table Tennis,Chess Club,Music
+S002,Basketball,Football
+S003,Chess Club,Debate,Music,Football
+S004,music
+S005,Pool
